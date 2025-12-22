@@ -1,0 +1,18 @@
+install deps
+>npm install
+
+run frontend
+>npm start
+
+>cd server/ecommerce
+
+install deps
+>npm install
+
+seed data
+>node seed/index.js
+>node seed/add-admin.js
+
+run backend
+>npm start
+

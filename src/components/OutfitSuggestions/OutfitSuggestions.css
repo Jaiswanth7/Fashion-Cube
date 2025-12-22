@@ -1,0 +1,277 @@
+/* Outfit Suggestions Styles */
+
+.outfit-suggestions-container {
+    margin: 30px 0;
+    padding: 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.suggestions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.suggestions-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.suggestions-header h2 i {
+    font-size: 24px;
+}
+
+.suggestions-subtitle {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.generate-more-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.generate-more-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.generate-more-btn i {
+    transition: transform 0.3s ease;
+}
+
+.generate-more-btn:hover i {
+    transform: rotate(180deg);
+}
+
+.outfit-suggestions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 24px;
+}
+
+.suggestion-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.suggestion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.suggestion-image {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+.suggestion-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.suggestion-card:hover .suggestion-image img {
+    transform: scale(1.05);
+}
+
+.suggestion-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    color: #333;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    box-shadow: 0 2px 10px rgba(255, 215, 0, 0.4);
+}
+
+.suggestion-badge i {
+    font-size: 12px;
+}
+
+.suggestion-content {
+    padding: 18px 16px;
+}
+
+.suggestion-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.suggestion-type {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #667eea;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.suggestion-items {
+    margin-bottom: 15px;
+}
+
+.items-count {
+    font-size: 13px;
+    color: #666;
+    margin: 0 0 10px 0;
+}
+
+.items-preview {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.item-thumbnail {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #f0f0f0;
+}
+
+.item-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item-more {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+}
+
+.save-outfit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.save-outfit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.save-outfit-btn i {
+    font-size: 14px;
+}
+
+.outfit-suggestions-loading,
+.outfit-suggestions-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.outfit-suggestions-loading .spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+.outfit-suggestions-empty i {
+    font-size: 60px;
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+.outfit-suggestions-empty h3 {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+}
+
+.outfit-suggestions-empty p {
+    opacity: 0.9;
+    font-size: 16px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .suggestions-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .generate-more-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .outfit-suggestions-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .outfit-suggestions-grid {
+        grid-template-columns: 1fr;
+    }
+}
